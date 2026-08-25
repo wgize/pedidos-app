@@ -1,0 +1,43 @@
+package com.wendel.pedidos.core.designsystem.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light
+val PrimaryLight = Color(0xFFBF3600)
+val OnPrimaryLight = Color(0xFFFFFFFF)
+val PrimaryContainerLight = Color(0xFFFFDBCB)
+val OnPrimaryContainerLight = Color(0xFF370B00)
+val SecondaryLight = Color(0xFF4C662B)
+val OnSecondaryLight = Color(0xFFFFFFFF)
+val SecondaryContainerLight = Color(0xFFCDEDA8)
+val OnSecondaryContainerLight = Color(0xFF102000)
+val TertiaryLight = Color(0xFF006874)
+val OnTertiaryLight = Color(0xFFFFFFFF)
+val TertiaryContainerLight = Color(0xFF9CF1FF)
+val OnTertiaryContainerLight = Color(0xFF001F24)
+val BackgroundLight = Color(0xFFFFF8F6)
+val OnBackgroundLight = Color(0xFF201A17)
+val SurfaceLight = Color(0xFFFFF8F6)
+val OnSurfaceLight = Color(0xFF201A17)
+val SurfaceVariantLight = Color(0xFFF5DED5)
+val OnSurfaceVariantLight = Color(0xFF53433D)
+
+// Dark
+val PrimaryDark = Color(0xFFFFB693)
+val OnPrimaryDark = Color(0xFF5E1800)
+val PrimaryContainerDark = Color(0xFF862A00)
+val OnPrimaryContainerDark = Color(0xFFFFDBCB)
+val SecondaryDark = Color(0xFFB2D18F)
+val OnSecondaryDark = Color(0xFF1F3701)
+val SecondaryContainerDark = Color(0xFF354E15)
+val OnSecondaryContainerDark = Color(0xFFCDEDA8)
+val TertiaryDark = Color(0xFF4CD9ED)
+val OnTertiaryDark = Color(0xFF00363D)
+val TertiaryContainerDark = Color(0xFF004F58)
+val OnTertiaryContainerDark = Color(0xFF9CF1FF)
+val BackgroundDark = Color(0xFF18120F)
+val OnBackgroundDark = Color(0xFFEEE0DA)
+val SurfaceDark = Color(0xFF18120F)
+val OnSurfaceDark = Color(0xFFEEE0DA)
+val SurfaceVariantDark = Color(0xFF53433D)
+val OnSurfaceVariantDark = Color(0xFFD8C2BA)
